@@ -1,2 +1,2 @@
 # Meu projeto
-Óla pessoal este é meu projeeto HTML
+Óla pessoal este é meu projeto HTML
